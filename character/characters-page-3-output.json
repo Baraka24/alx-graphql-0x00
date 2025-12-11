@@ -1,0 +1,74 @@
+{
+  "data": {
+    "page3": {
+      "info": {
+        "count": 826,
+        "pages": 42,
+        "next": 4,
+        "prev": 2
+      },
+      "results": [
+        {
+          "id": "41",
+          "name": "Bepisian",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/41.jpeg"
+        },
+        {
+          "id": "42",
+          "name": "Bearded Gentleman",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/42.jpeg"
+        },
+        {
+          "id": "43",
+          "name": "Beastmaster",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/43.jpeg"
+        },
+        {
+          "id": "44",
+          "name": "Beatrice",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/44.jpeg"
+        },
+        {
+          "id": "45",
+          "name": "Beauty",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/45.jpeg"
+        },
+        {
+          "id": "46",
+          "name": "Beetle",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/46.jpeg"
+        },
+        {
+          "id": "47",
+          "name": "Bender",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/47.jpeg"
+        },
+        {
+          "id": "48",
+          "name": "Bepnox",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/48.jpeg"
+        },
+        {
+          "id": "49",
+          "name": "Bernard",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/49.jpeg"
+        },
+        {
+          "id": "50",
+          "name": "Bert",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/50.jpeg"
+        }
+      ]
+    }
+  }
+}

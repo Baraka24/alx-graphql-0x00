@@ -1,0 +1,74 @@
+{
+  "data": {
+    "page2": {
+      "info": {
+        "count": 826,
+        "pages": 42,
+        "next": 3,
+        "prev": 1
+      },
+      "results": [
+        {
+          "id": "21",
+          "name": "Armando",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/21.jpeg"
+        },
+        {
+          "id": "22",
+          "name": "Armthulhu",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/22.jpeg"
+        },
+        {
+          "id": "23",
+          "name": "Arnold",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/23.jpeg"
+        },
+        {
+          "id": "24",
+          "name": "Arugula",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/24.jpeg"
+        },
+        {
+          "id": "25",
+          "name": "Ashen One",
+          "status": "unknown",
+          "image": "https://rickandmortyapi.com/api/character/avatar/25.jpeg"
+        },
+        {
+          "id": "26",
+          "name": "Asparagus",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/26.jpeg"
+        },
+        {
+          "id": "27",
+          "name": "Astrophage",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/27.jpeg"
+        },
+        {
+          "id": "28",
+          "name": "Athena",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/28.jpeg"
+        },
+        {
+          "id": "29",
+          "name": "Atlas",
+          "status": "Dead",
+          "image": "https://rickandmortyapi.com/api/character/avatar/29.jpeg"
+        },
+        {
+          "id": "30",
+          "name": "Atom Eve",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/30.jpeg"
+        }
+      ]
+    }
+  }
+}

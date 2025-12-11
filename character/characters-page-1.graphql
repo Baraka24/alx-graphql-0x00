@@ -1,0 +1,17 @@
+query GetCharactersByPages {
+  page1: characters(page: 1) {
+    info {
+      count
+      pages
+      next
+      prev
+    }
+    results {
+      id
+      name
+      status
+      image
+    }
+  }
+
+}
